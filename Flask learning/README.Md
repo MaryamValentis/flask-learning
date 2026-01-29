@@ -1,60 +1,35 @@
-# What I Built
-A REST API that serves Nigerian government MDA (Ministry) data with calculated statistics.
+# Federal Civil Service API (Flask Learning Journey)
 
-## Available Routes & Expected outputs
+## Project Overview
+A scalable REST API designed to manage employee data across multiple Government Ministries (MDAs). This project demonstrates **Enterprise Data Architecture**, **JSON Persistence**, and **Dynamic Routing**.
 
-## 1. Home page
--**Route:** `GET /` 
-- **Expected output:** ```text "Welcome to MDA payroll API"```
+**Current Status:** Day 3 Complete (Data Persistence & Analytics)
 
-## 2. Test JSON
--**Route:** `GET /api/test`
-- **Expected output:** ```json  {
-        "message":"This is JSON data",
-        "status":"success",
-        "day": 2
-    }
-    ```
-## 3. Education MDA Data 
--**Route** `GET /api/mda/education`
--**Expected output:** ```json {
-    "mda_name":"Federal Ministry of Education",
-    "employees":[
-        #employee_1
-        {"employee_id":"FME-001",
-         "full_name":"Dr. Adebayo Ogunleso",
-         "grade_level":"16","monthly_salary":750000,
-         "job_title":"Director Of Tertiary Education",
-         "Department":"Tertiary Education"},
-      ...
-    ]
-}
-```
-## 4. Education Statistics
--**Route** `GET /api/stats/education` 
--**Expected output:** ```json {
-    "average_salary":456000.0,
-    "highest_paid": {
-        "name":"Dr. Adebayo Ogunleso",
-        "salary": 750000,
-        },
-        "mda_name": "Federal Ministry of Education",
-        "total_employees":5
-}
-```
-## 5. Dynamic Route(Success)
--**Route**`GET /api/mda/<mda_name>` 
--**Expected output:** ```text "Return the Education data (same as above)"```
+## Features (Day 3)
+- **Multi-Tenant Architecture:** Supports distinct data for Education, Health, and Finance ministries.
+- **Data Persistence:** Uses `data.json` for scalable data storage (simulating a NoSQL database).
+- **Financial Analytics:** Automatically calculates Total Wage Bill, Average Salary, and Highest Earners per Ministry.
+- **Cross-Ministry Search:** specific endpoints to filter employees by Grade Level across the entire government.
+- **Error Handling:** Robust try/except blocks for file operations and invalid requests.
 
-## 6. Dynamic Route(Error Handling)
--**Route**`GET /api/mda/<mda_name>`
--**Expected output:** ```json {
-    "error":"MDA not found",
-    "requested":"mda_name"
-}
-```
+## Project Structure
+### 1. General Info
+- `GET /` : Health check and available endpoints.
+
+### 2. Ministry Operations
+- `GET /api/mdas` : List all registered Ministries.
+- `GET /api/mda/<name>` : Retrieve full staff list for a specific Ministry (e.g., `education`, `finance`).
+
+### 3. Analytics & Reporting
+- `GET /api/stats/<name>` : View salary analytics and staff counts.
+  - *Returns: Total Monthly Wage Bill, Average Salary, Highest Earner.*
+
+### 4. Search
+- `GET /api/search/grade/<level>` : Find all employees on a specific Grade Level (e.g., `10`, `16`) across ALL ministries.
 
 ## How to Run
-```bash pip install flask
-python app.py
-```
+1. Clone the repository.
+2. Ensure `data.json` is present.
+3. Run the server:
+```bash
+   python app_v2.py

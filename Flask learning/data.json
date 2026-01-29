@@ -1,0 +1,157 @@
+{
+  "mdas": {
+    "education": {
+      "mda_name": "Federal Ministry of Education",
+      "budget": 120000000,
+      "employees": [
+        {
+          "id": "EDU-001",
+          "name": "Dr. Adebayo Ogunleso",
+          "position": "Director of Tertiary Education",
+          "grade_level": "16",
+          "department": "Tertiary Education",
+          "salary": 750000,
+          "status": "Active"
+        },
+        {
+          "id": "EDU-002",
+          "name": "Mrs. Grace Okon",
+          "position": "Principal Inspector",
+          "grade_level": "14",
+          "department": "Quality Assurance",
+          "salary": 550000,
+          "status": "Active"
+        },
+        {
+          "id": "EDU-003",
+          "name": "Adamu Shehu",
+          "position": "Senior Education Officer",
+          "grade_level": "10",
+          "department": "Secondary Education",
+          "salary": 300000,
+          "status": "Active"
+        },
+        {
+          "id": "EDU-004",
+          "name": "Chidinma Nwosu",
+          "position": "Assistant Admin Officer",
+          "grade_level": "08",
+          "department": "Administration",
+          "salary": 180000,
+          "status": "On Leave"
+        },
+        {
+          "id": "EDU-005",
+          "name": "Bala Mohammed",
+          "position": "Clerical Officer",
+          "grade_level": "06",
+          "department": "Logistics",
+          "salary": 120000,
+          "status": "Active"
+        }
+      ]
+    },
+    "health": {
+      "mda_name": "Federal Ministry of Health",
+      "budget": 450000000,
+      "employees": [
+        {
+          "id": "HLT-001",
+          "name": "Dr. Ngozi Eze",
+          "position": "Chief Medical Consultant",
+          "grade_level": "17",
+          "department": "Clinical Services",
+          "salary": 1200000,
+          "status": "Active"
+        },
+        {
+          "id": "HLT-002",
+          "name": "Dr. Ibrahim Yusuf",
+          "position": "Senior Surgeon",
+          "grade_level": "15",
+          "department": "Surgery",
+          "salary": 850000,
+          "status": "Active"
+        },
+        {
+          "id": "HLT-003",
+          "name": "Fatima Bello",
+          "position": "Senior Nursing Officer",
+          "grade_level": "12",
+          "department": "Nursing",
+          "salary": 400000,
+          "status": "Suspended"
+        },
+        {
+          "id": "HLT-004",
+          "name": "Emmanuel Bassey",
+          "position": "Laboratory Technologist",
+          "grade_level": "10",
+          "department": "Laboratory",
+          "salary": 300000,
+          "status": "Active"
+        },
+        {
+          "id": "HLT-005",
+          "name": "Sarah Dauda",
+          "position": "Health Records Officer",
+          "grade_level": "08",
+          "department": "Records",
+          "salary": 180000,
+          "status": "Active"
+        }
+      ]
+    },
+    "finance": {
+      "mda_name": "Federal Ministry of Finance",
+      "budget": 800000000,
+      "employees": [
+        {
+          "id": "FIN-001",
+          "name": "Alhaji Kabiru Musa",
+          "position": "Director of Budget",
+          "grade_level": "17",
+          "department": "Budget Office",
+          "salary": 950000,
+          "status": "Active"
+        },
+        {
+          "id": "FIN-002",
+          "name": "Funke Williams",
+          "position": "Chief Accountant",
+          "grade_level": "15",
+          "department": "Treasury",
+          "salary": 700000,
+          "status": "Active"
+        },
+        {
+          "id": "FIN-003",
+          "name": "Emeka Okafor",
+          "position": "Senior Auditor",
+          "grade_level": "12",
+          "department": "Audit",
+          "salary": 450000,
+          "status": "Active"
+        },
+        {
+          "id": "FIN-004",
+          "name": "Zainab Ali",
+          "position": "Tax Officer I",
+          "grade_level": "09",
+          "department": "Taxation",
+          "salary": 250000,
+          "status": "Active"
+        },
+        {
+          "id": "FIN-005",
+          "name": "John Peter",
+          "position": "Data Entry Clerk",
+          "grade_level": "07",
+          "department": "ICT",
+          "salary": 150000,
+          "status": "Active"
+        }
+      ]
+    }
+  }
+}
